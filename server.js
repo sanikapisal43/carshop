@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-mongoose.connect('mongodb+srv://sanikapisal43_db_user:sanika1903@cluster0.cmnu0zp.mongodb.net/carshop?retryWrites=true&w=majority')
+mongoose.connect(process.env.MONGO_URI)
     .then(() => console.log('✅ MongoDB Connected!'))
     .catch(err => console.log('Mongo Error:', err));
 
@@ -48,4 +48,5 @@ app.get('/api/users', async (req, res) => {
     res.json(users);
 });
 
-app.listen(3000, () => console.log('Backend chalu aahe - http://localhost:3000'));
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => console.log('Backend chalu aahe - ' + PORT));
