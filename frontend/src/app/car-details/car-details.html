@@ -1,0 +1,58 @@
+<div class="details-page">
+    <!-- DAVIKADE PHOTO + UJVIKADE DETAILS -->
+    <div class="details-grid">
+
+        <!-- LEFT - PHOTOS -->
+        <div class="left">
+            <div class="main-img">
+                <img [src]="selectedImg" alt="Mahindra XUV700 AX7" />
+            </div>
+            <div class="thumbs">
+                <img *ngFor="let img of gallery" [src]="img" (click)="selectedImg = img"
+                    [class.active]="selectedImg === img" />
+            </div>
+        </div>
+
+        <!-- RIGHT - DETAILS -->
+        <div class="right">
+            <h1>Mahindra XUV700 AX7</h1>
+            <p class="rating">⭐ 4.8 • 7 Seats • Diesel • Automatic</p>
+
+            <div class="price-box">
+                <div>
+                    <b class="price">₹2499<span>/day</span></b>
+                    <p class="tax">+ taxes • Free Cancellation</p>
+                </div>
+                <button (click)="bookNow()" class="book-btn">Book Now</button>
+            </div>
+
+            <div style="display:flex; gap:10px; margin:10px 0;">
+                <div style="flex:1">
+                    <label style="font-size:13px;">Pickup Date</label>
+                    <input type="date" [(ngModel)]="pickupDate"
+                        style="width:100%; padding:8px; border-radius:8px; border:1px solid #ddd;" />
+                </div>
+                <div style="flex:1">
+                    <label style="font-size:13px;">Return Date</label>
+                    <input type="date" [(ngModel)]="returnDate"
+                        style="width:100%; padding:8px; border-radius:8px; border:1px solid #ddd;" />
+                </div>
+            </div>
+
+            <div class="features">
+                <p>✅ Free Cancellation</p>
+                <p>✅ Full Insurance Included</p>
+                <p>✅ 300 km Free Per Day</p>
+                <p>✅ Home Delivery in Mhasvad</p>
+            </div>
+
+            <div class="specs">
+                <div><b>7</b><span>Seats</span></div>
+                <div><b>Diesel</b><span>Fuel</span></div>
+                <div><b>Auto</b><span>Gear</span></div>
+                <div><b>4.8</b><span>Rating</span></div>
+            </div>
+        </div>
+
+    </div>
+</div>

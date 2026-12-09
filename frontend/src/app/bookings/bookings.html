@@ -1,0 +1,37 @@
+<div class="booking-page">
+    <h1>Book Mahindra XUV700 AX7</h1>
+    <p class="sub">₹2499/day • 7 Seats • Diesel • Automatic • Mhasvad</p>
+
+    <div class="booking-box" *ngIf="!booked">
+        <label>Your Name</label>
+        <input [(ngModel)]="name" placeholder="Enter your name" />
+
+        <label>Phone Number</label>
+        <input [(ngModel)]="phone" placeholder="Enter phone number" />
+
+        <label>Pickup Date</label>
+        <input type="date" [(ngModel)]="pickupDate" />
+
+        <label>Return Date</label>
+        <input type="date" [(ngModel)]="returnDate" />
+
+        <!-- PRICE CALCULATOR -->
+        <div class="price-summary" *ngIf="totalDays > 0">
+            <div><span>{{totalDays}} Days x ₹{{pricePerDay}}</span><b>₹{{totalPrice}}</b></div>
+            <div><span>Taxes & Fees</span><b>₹0</b></div>
+            <div class="total"><span>Total Price</span><b>₹{{totalPrice}}</b></div>
+        </div>
+
+        <button (click)="confirmBooking()" class="confirm-btn">
+            Confirm Booking <span *ngIf="totalDays > 0">• ₹{{totalPrice}}</span>
+        </button>
+    </div>
+
+    <div class="success" *ngIf="booked">
+        <h2>✅ Booking Confirmed!</h2>
+        <p>Thank you <b>{{name}}</b>! Your XUV700 is booked from <b>{{pickupDate}}</b> to <b>{{returnDate}}</b>.</p>
+        <p><b>{{totalDays}} Days • Total: ₹{{totalPrice}}</b></p>
+        <p>We will call you on <b>{{phone}}</b>.</p>
+        <a routerLink="/cars" class="back-btn">Back to Cars</a>
+    </div>
+</div>

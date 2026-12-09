@@ -1,0 +1,12 @@
+<div class="box">
+    <h2>Login</h2>
+    <input [(ngModel)]="email" placeholder="Email" type="email" />
+    <input [(ngModel)]="password" type="password" placeholder="Password" />
+
+    <p *ngIf="message" style="color:red; font-size:14px;">{{message}}</p>
+
+    <button (click)="login()" [disabled]="loading">
+        {{ loading ? 'Logging in...' : 'Login' }}
+    </button>
+    <p>New user? <a routerLink="/register">Register</a></p>
+</div>

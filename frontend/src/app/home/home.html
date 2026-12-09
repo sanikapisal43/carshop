@@ -1,0 +1,37 @@
+<div class="hero">
+    <div class="hero-text">
+        <span class="badge">🔥 #1 Car Rental in Maharashtra</span>
+        <h1>Rent Cars Easily in <span>Maharashtra</span></h1>
+        <p>Best price • No hidden charges • Free cancellation</p>
+        <div class="hero-btns">
+            <a routerLink="/cars" class="btn">Explore Cars →</a>
+            <a routerLink="/car-details" class="btn2">Book Thar @ ₹2799</a>
+        </div>
+        <div class="stats">
+            <div><b>500+</b><span>Happy Customers</span></div>
+            <div><b>50+</b><span>Cars Available</span></div>
+            <div><b>4.8⭐</b><span>Rating</span></div>
+        </div>
+    </div>
+    <div class="hero-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR5l8qbK1fcsWfLFbpKHCqHR9Ccxxigux8S9ZOW6-6hQ&s=10"
+            alt="Mahindra Thar" />
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-head">
+        <h2>Popular Cars</h2>
+        <p>{{cars.length}} Cars Available in Mhasvad</p>
+    </div>
+    <div class="grid">
+        <div class="card" *ngFor="let car of cars">
+            <img [src]="car.img || 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR5l8qbK1fcsWfLFbpKHCqHR9Ccxxigux8S9ZOW6-6hQ&s=10'" />
+            <div class="info">
+                <h3>{{car.name}}</h3>
+                <p>⭐ {{car.rating || 4.8}} • {{car.seats || 5}} Seats • {{car.fuel || 'Petrol'}}</p>
+                <div class="row"><b>₹{{car.price}}/day</b><a routerLink="/car-details" class="book">Book Now</a></div>
+            </div>
+        </div>
+    </div>
+</div>
