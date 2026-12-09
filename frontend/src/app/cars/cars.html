@@ -1,0 +1,25 @@
+<div class="cars-page">
+
+    <!-- FILTER BUTTONS -->
+    <div class="filters">
+        <button (click)="filter='all'" [class.active]="filter==='all'">All ({{cars.length}})</button>
+        <button (click)="filter='suv'" [class.active]="filter==='suv'">SUV</button>
+        <button (click)="filter='hatchback'" [class.active]="filter==='hatchback'">Hatchback</button>
+        <button (click)="filter='sedan'" [class.active]="filter==='sedan'">Sedan</button>
+    </div>
+
+    <div class="grid">
+        <div class="card" *ngFor="let car of filteredCars">
+            <img [src]="car.img || 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRR5l8qbK1fcsWfLFbpKHCqHR9Ccxxigux8S9ZOW6-6hQ&s=10'"
+                [alt]="car.name" />
+            <div class="info">
+                <h3>{{car.name}}</h3>
+                <p>⭐ {{car.rating || 4.8}} • {{car.seats || 5}} Seats • {{car.fuel || 'Petrol'}}</p>
+                <div class="row">
+                    <b>₹{{car.price}}/day</b>
+                    <a routerLink="/car-details" class="book">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

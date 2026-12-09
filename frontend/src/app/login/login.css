@@ -1,0 +1,29 @@
+.box {
+    max-width: 350px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #ddd;
+    font-family: sans-serif;
+    text-align: center
+}
+
+.box input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-sizing: border-box
+}
+
+.box button {
+    width: 100%;
+    background: #ff6b00;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer
+}

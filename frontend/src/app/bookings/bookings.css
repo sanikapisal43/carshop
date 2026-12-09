@@ -1,0 +1,95 @@
+.booking-page {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 30px 20px 60px;
+    font-family: Arial, sans-serif;
+}
+
+.booking-page h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+}
+
+.sub {
+    color: #666;
+    margin: 0;
+}
+
+.booking-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 22px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.booking-box label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.booking-box input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.price-summary {
+    background: #fff7f0;
+    border: 1px solid #ffd9b3;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.price-summary div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.price-summary .total {
+    border-top: 1px dashed #ffb37a;
+    padding-top: 8px;
+    font-size: 16px;
+}
+
+.confirm-btn {
+    background: #ff6b00;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 14px;
+}
+
+.success {
+    background: #e8ffe8;
+    border: 1px solid #8fd68f;
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 14px;
+    background: #111;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+}

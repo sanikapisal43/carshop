@@ -1,0 +1,10 @@
+<div class="box">
+    <h2>Register</h2>
+    <input [(ngModel)]="name" placeholder="Full Name" />
+    <input [(ngModel)]="email" placeholder="Email" />
+    <input [(ngModel)]="password" type="password" placeholder="Password" />
+    <button (click)="register()" [disabled]="loading">
+        {{ loading ? 'Creating...' : 'Create Account' }}
+    </button>
+    <p>Already have account? <a routerLink="/login">Login</a></p>
+</div>
